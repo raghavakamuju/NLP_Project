@@ -1,0 +1,41 @@
+# NIST NVD Information Extraction System
+# Dependencies
+
+# Streamlit UI
+streamlit==1.29.0
+streamlit-option-menu==0.3.6
+
+# HTTP Requests
+requests==2.31.0
+aiohttp==3.9.1
+
+# NLP Libraries
+spacy==3.7.2
+transformers==4.36.0
+torch==2.1.0
+sentence-transformers==2.2.2
+
+# Text Processing
+nltk==3.8.1
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Data Handling
+pandas==2.1.4
+numpy==1.26.2
+
+# Visualization
+plotly==5.18.0
+altair==5.2.0
+
+# Rate Limiting
+ratelimit==2.2.1
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Progress Bar
+tqdm==4.66.1
+
+# JSON Schema Validation
+jsonschema==4.20.0
